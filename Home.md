@@ -16,7 +16,7 @@ Thanks to everyone who helped to create this game (sorry if someone is missing, 
 __Design__:
 
 - [Fursa Eugen](https://www.behance.net/fursa-yevgeniy)
-- [Sergii Kucher] (https://www.facebook.com/kucher.sergij)
+- [Sergii Kucher](https://www.facebook.com/kucher.sergij)
 
 __Game quality, ideas, almost everythin__:
 
