@@ -52,4 +52,4 @@ corresponding files is _raw_ directory. The (single) race which used in campaign
 
 
 ## P.S.
-If you have other questions you can contact [me](yaroslavlancelot@gmail.com) directly.
+If you have other questions you can contact __yaroslavlancelot@gmail.com__ directly.
