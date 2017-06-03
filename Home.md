@@ -11,7 +11,7 @@
 
 ## Contributors
 
-Thanks to everyone who helped to create this game:
+Thanks to everyone who did this game:
 
 __Design__:
 
