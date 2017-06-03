@@ -1,10 +1,10 @@
-##Graphic and Physic engine
+## Graphic and Physic engine
 
 [AndEngine](http://www.andengine.org/blog/) is used as the graphic engine. It's available only for Android OS. 
 For physics [physics extension](https://github.com/nicolasgramlich/AndEnginePhysicsBox2DExtension) was used, which is the wrapper 
 of [box2d](http://box2d.org/).
 
-##Project structure
+## Project structure
 Graphic and Physics used as sub-modules. For introduction to engine please take a look on [reference](http://www.andengine.org/blog/).
 
 Main package is split on 3 main group: *android*, *game* and *general*.
@@ -13,7 +13,7 @@ Main package is split on 3 main group: *android*, *game* and *general*.
 - General: contains mostly utils, just plain old java code (few more classes there by mistake, and would be moved soon:)).
 - Game:  contains the games screens, game logic, components tightly coupled with engines etc. Please take a look on section below for more info.
 
-##Game package structure
+## Game package structure
 For me it looks that package names are self-describing, so it's approximately clear who and where is responsible.
 
 *engine* contains specific classes which are more like extension or concrete implementation (in general way) for Graphic engine parts.
@@ -24,12 +24,13 @@ For me it looks that package names are self-describing, so it's approximately cl
 
 *sandbox* contains only classes which in touch of sandbox mode. It was added in the late stage and got separate package.
 
-##Code style
+## Code style
 Package of [code style](https://github.com/YaroslavHavrylovych/eafall/tree/develop/IdeSettings/config) included in the project.
 Usually AndEngine comments style were used, but in general 
 [Android code convention](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md) is fine.
 
-##Resources
+## Resources
+
 __Images__:
 
 Most images placed in assets in _graphics_ folder. Those images are used in game (units, building, objects etc). 
@@ -50,5 +51,5 @@ _Game balance_ you could change building prices and units characteristics with c
 corresponding files is _raw_ directory. The (single) race which used in campaign is called _mutants_.
 
 
-##P.S.
+## P.S.
 If you have other questions you can contact [me](yaroslavlancelot@gmail.com) directly.

@@ -1,4 +1,4 @@
-##Changing buildings and units
+## Changing buildings and units
 
 You can directly change buildings prices and attributes in
 [buildings config file](https://github.com/YaroslavHavrylovych/eafall/blob/develop/eafall/src/main/res/raw/mutants_buildings.xml).
@@ -6,9 +6,9 @@ You can directly change buildings prices and attributes in
 Same is possible for units in
 [units config file](https://github.com/YaroslavHavrylovych/eafall/blob/develop/eafall/src/main/res/raw/mutants_units.xml).
 
-##Changing armor/damage
+## Changing armor/damage
 
-Changing the whole game specific values of armor and damage is possible by modifiyng java code. To take a look on existing dama and armor types,
+Changing the whole game specific values of armor and damage is possible by modifying java code. To take a look on existing damage and armor types,
 take a look on 
 [Damage.java](https://github.com/YaroslavHavrylovych/eafall/blob/develop/eafall/src/main/java/com/yaroslavlancelot/eafall/game/entity/gameobject/equipment/damage/Damage.java)
 or
