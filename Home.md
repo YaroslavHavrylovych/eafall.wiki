@@ -25,7 +25,7 @@ __Game quality, ideas, almost everything__:
 
 __Development__:
 
-- [Vladyslav Besnisko]()
+- Vladyslav Besnisko
 - [Dima Humenuk](https://www.facebook.com/dima.gumeniuk.7)
 - [Andriy Polischuk](https://www.facebook.com/andrey.polishchuk.71)
 
