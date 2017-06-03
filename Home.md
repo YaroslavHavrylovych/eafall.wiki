@@ -1,10 +1,10 @@
 - [Inroduction](introduction)
 
 ## Users
-- [Units & Buildings](units_and_buildings) not implemented yet
-- [Game world history](world_history) not implemented yet
+- [Units & Buildings](Units-and-buildings) not implemented yet
+- [Game world history](The-game-world-history) not implemented yet
 
 ## Developers
-- [Project owerview](project_overview)
-- [Create own build](build_info)
-- [Changing balance](balans_info)
+- [Project owerview](Project-overview)
+- [Create own build](Building-the-project)
+- [Changing balance](Editing-game-balance)
