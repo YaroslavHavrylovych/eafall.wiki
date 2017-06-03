@@ -13,7 +13,7 @@ Main package is split on 3 main group: *android*, *game* and *general*.
 - General: contains mostly utils, just plain old java code (few more classes there by mistake, and would be moved soon:)).
 - Game:  contains the games screens, game logic, components tightly coupled with engines etc. Please take a look on section below for more info.
 
-## Game package structure
+## Game packages structure
 For me it looks that package names are self-describing, so it's approximately clear who and where is responsible.
 
 *engine* contains specific classes which are more like extension or concrete implementation (in general way) for Graphic engine parts.
