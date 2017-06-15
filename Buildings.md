@@ -1,6 +1,8 @@
 ## Ships producing buildings
 
-Note: upgrade of the build would exclude previous price 
+Notes:
+* Each building (which produces ships) generates oxygen in amount which equal to 5% of building original price.
+* Upgrade of the build would exclude previous price 
 (e.g. first building 230, upgraded building 430 so upgrade price 430-230 = 200)
 
 | Building | Produces | Cost | Effective against (by damage type) |
@@ -30,4 +32,4 @@ Note: upgrade of the build would exclude previous price
 [hell]: buildings/hell.png
 [bastion]: buildings/bastion.png
 [reptile_city]: buildings/reptile_city.png
-[kinf_of_snakes]: buildings/king_of_snakes.png
+[king_of_snakes]: buildings/king_of_snakes.png
