@@ -1,5 +1,5 @@
-- [Introduction](introduction)
-- [Privacy policy](privacy_policy.html)
+- [Introduction](Introduction)
+- [Privacy policy](Privacy_policy)
 
 ## Users
 - [Ships & Buildings](Ships-and-buildings)
