@@ -1,7 +1,7 @@
 ## Ships producing buildings
 
 Notes:
-* Each building (which produces ships) generates oxygen in amount which equal to 5% of building original price.
+* Each building (which produces ships) generates oxygen in an amount which equals to 5% of building original price.
 * Upgrade of the build would exclude previous price 
 (e.g. first building 230, upgraded building 430 so upgrade price 430-230 = 200)
 
