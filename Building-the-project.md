@@ -12,11 +12,11 @@ git clone --recursive git@github.com:YaroslavHavrylovych/eafall.git
 ```
 
 ## Build
-Once the project is loaded you could build with
+Once the project is loaded, you could build with
 
 ```
 ./gradlew clean assembleDebug
 ```
 
 ## Run
-Just find built *apk* file and run it on a device.
+Just find built *APK* file and run it on a device.
